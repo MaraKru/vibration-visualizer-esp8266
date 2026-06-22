@@ -14,6 +14,7 @@ A hands-on electronics learning project where I built a real-time vibration moni
 * Communication: MQTT protocol
 * Visualization: Python 3, matplotlib, paho-mqtt
 * Protocol Libraries: PubSubClient (Arduino), paho-mqtt (Python)
+* 3D Design: Fusion 360, Bambu Lab 3D printer, PLA filament
 
 
 ### My Development Journey
@@ -56,6 +57,15 @@ The Python client automatically rotates through brokers if one becomes unrespons
 ![MQTT video](docs/mqtt_gif.gif)
 
 
+5. Enclosure Design & 3D Printing
+
+To make the device portable, I designed a custom 3D enclosure. The case has two compartments: one side for the ESP8266 + MPU-9250 sensor, the other side houses a battery compartment for standalone operation. This was my first experience with 3D modeling for functional electronics
+
+![looks](docs/enclosure.jpg)
+![details](docs/top.jpg)
+![we](docs/we.jpg)
+
+
 
 ### How It Works
 
@@ -75,6 +85,9 @@ Data Flow:
 * Embedded C++: Writing firmware for resource-constrained devices
 * Python Data Visualization: Real-time plotting with matplotlib
 * Debugging: Solving hardware-software integration issues
+* 3D Design for Electronics: Modeling enclosures with Fusion 360
+* 3D Printing: Slicer settings, PLA material properties, print orientation
+
 
 
 ### My Engineering Insights
